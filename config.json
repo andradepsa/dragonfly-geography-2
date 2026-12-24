@@ -1,0 +1,11 @@
+{
+  "project": "Dragonfly Geography",
+  "discipline": "Geography",
+  "volume": 2,
+  "repository": "dragonfly-geography-2",
+  "previous_volume": "dragonfly-geography",
+  "active_until_full": "dragonfly-geography",
+  "next_volume": "dragonfly-geography-2",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
